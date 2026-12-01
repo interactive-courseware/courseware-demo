@@ -35,6 +35,8 @@ python3 -m http.server 8817 --bind 127.0.0.1
 
 ## 更新讲稿和课堂页
 
+两讲采用《数值计算方法》第一节理论课的视觉样式。第一页将本讲问题与直线图并置；授课页用教材主题标示位置，按内容展开推导、读图和随堂实验。放映时可用页面概览直接选题；下载的 PowerPoint 采用相同页序与图表数据。
+
 在讲稿中调整正文、图表、算例与教材映射。每讲的 `coverage` 以确切页标题关联教材。正文公式用 `\( ... \)`，`equation` 和 `steps[].equation` 填裸 TeX。JSON 中的反斜杠须转义。作者机使用 Node.js、Python 的 `python-pptx`、`Pillow`、`lxml` 和 `playwright`、可启动的 Chrome，以及 Microsoft Office 提供的 MathML 转 OMML 样式表 `MML2OMML.XSL`。若样式表位置与 macOS Word 默认安装不同，设置 `COURSEWARE_MML2OMML` 指向实际文件。[本课讲稿](slides.json) · [作者环境与示例](https://github.com/interactive-courseware/courseware-skill/blob/main/references/lesson-presentations.md)
 
 在相邻检出的技能仓库可用时，从本仓库运行生成器。
