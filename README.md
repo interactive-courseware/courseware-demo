@@ -1,6 +1,6 @@
 # courseware-demo · 把变化画出来
 
-符合 `courseware-skill` v1.0 的静态示范课程。学生从课时入口翻阅课堂讲授页，可下载同版可编辑 PowerPoint，并从“随堂练习”进入判断题或可拖动参数的 Canvas 实验。
+符合 `courseware-skill` v1.0 的静态示范课程。学生在原生课堂页选择文字和公式，逐步展开推导，通过“课堂实验”在同页操作模型与核对数据，并在“随堂自测”提交数值、获得即时反馈。工具栏也可下载可编辑 PowerPoint。
 
 ## 内容
 
@@ -33,15 +33,15 @@ python3 -m http.server 8817 --bind 127.0.0.1
 
 课程运行不调用服务器 API，也不依赖在线字体或脚本。所有资源采用相对路径，可整体挂载到任意多层发布前缀。计划课时不提供空入口，不把练习状态冒充平台个人学习进度。
 
-## 更新讲稿和预览
+## 更新讲稿和课堂页
 
-修改本仓库根目录的 [slides.json](slides.json) 来调整逐页讲稿、算例、图表数据和阅读章目。两讲使用技能仓库的 `assets/lecture-template.pptx`。在作者机准备 `python-pptx`、`PyMuPDF`、`Pillow` 及可执行的 LibreOffice `soffice`，从本仓库运行以下命令。
+修改本仓库根目录的 [slides.json](slides.json) 来调整逐页讲稿、算例、图表数据和阅读章目。两讲使用技能仓库的 `assets/lecture-template.pptx`。在作者机准备 `python-pptx`、`Pillow` 和用于提取活动的 `lxml`，从本仓库运行以下命令。
 
 ```sh
 python3 ../courseware-skill/scripts/build_decks.py .
 ```
 
-核对两讲的翻页、PPTX 下载和活动入口后，将生成的 PPTX、预览图片、页面及更新的 `course.json` 一起提交。课堂讲解改在讲稿中，操作环节改在对应的 `activity.html` 及实验脚本中。浏览时只需要课程包内的静态文件。
+核对两讲的目录跳页、推导、PPTX 下载、课堂实验和自测后，将生成的 PPTX、原生课堂页面、脚本及更新的 `course.json` 一起提交。课堂讲解改在讲稿中，操作环节改在对应的 `activity.html` 及实验脚本中。浏览时只需要课程包内的静态文件。
 
 ## 校验与接入
 

@@ -1,8 +1,84 @@
-<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>亲手改变一条直线</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="../../../../web/presentation/presentation.css"><script defer src="../../../../web/presentation/presentation.js"></script></head>
-<body><main><nav aria-label="课件工具"><a href="../../../../web/index.html">课程目录</a><div class="tools"><a href="https://openstax.org/books/college-algebra-2e/pages/4-2-modeling-with-linear-functions">本讲教材</a><a href="activity.html">随堂练习</a><button id="fullscreen">全屏</button><a class="download" href="experiment.pptx" download>下载 PowerPoint</a></div></nav>
-<h1 class="only-reader">亲手改变一条直线</h1><div class="stage"><figure><img src="slides/01.webp" alt="第 1 页：亲手改变一条直线" width="1440" height="810" ><template><h2>亲手改变一条直线</h2><p>拖动参数观察变化，并通过示例数据验证自己的判断。</p></template></figure><figure hidden><img src="slides/02.webp" alt="第 2 页：实验先写预测，再动滑块" width="1440" height="810" loading=lazy><template><h2>实验先写预测，再动滑块</h2><p>打开随堂练习，把斜率设为 1、截距设为 0。记录 x = −1、0、1 时的 y 值，作为比较组。</p><p>分别研究斜率和截距。每次只改一个参数，在观察图像前先写下自己的预测。</p></template></figure><figure hidden><img src="slides/03.webp" alt="第 3 页：固定截距能观察绕纵轴截点的转动" width="1440" height="810" loading=lazy><template><h2>固定截距能观察绕纵轴截点的转动</h2><p>保持 b = 1，把 k 从 1 改成 2。x = 0 时，两条线都通过 (0,1)。在 x = 1 处，新直线高出 1。</p><p>在 x = −1 处，差异方向相反。两条线在同一横坐标 x 的高度差为 (k₂−k₁)x。</p><p>y₂(x) − y₁(x) = (k₂ − k₁)x</p></template></figure><figure hidden><img src="slides/04.webp" alt="第 4 页：固定斜率能观察等距的平移" width="1440" height="810" loading=lazy><template><h2>固定斜率能观察等距的平移</h2><p>取 k = 2，先设 b = −1，再设 b = 2。在 x = −1、0、1 三处各记录两次输出。</p><p>三个位置的 y 值依次从 −3、−1、1 变为 0、2、4；差恒为 3。相同的纵向位移保留了直线的斜率。</p><p>Δy = b₂ − b₁</p></template></figure><figure hidden><img src="slides/05.webp" alt="第 5 页：把参数恢复出来，再用第三点检验" width="1440" height="810" loading=lazy><template><h2>把参数恢复出来，再用第三点检验</h2><p>打开练习页的 CSV，选取 (−1,−1)、(1,3) 求斜率 4/2 = 2。将 x = 1 代回得到 b = 1。</p><p>把 (0,1) 留作独立检验点，模型给出 1。图显示三组数，横轴和纵轴均为无量纲变量。</p><p>ŷ = 2x + 1</p><p>输入 x / 输出 y：(-1, -1)、(0, 1)、(1, 3)</p></template></figure><figure hidden><img src="slides/06.webp" alt="第 6 页：残差给模型一次反驳的机会" width="1440" height="810" loading=lazy><template><h2>残差给模型一次反驳的机会</h2><p>若另一次读数为 x = 2、y = 5.3，模型预测 5.0，残差为 +0.3。残差符号说明观测在直线的哪一侧。</p><p>还需知道读数精度。若容许绝对误差是 0.1，该点超出容差；若是 0.5，单个观测不足以判定模型失效。</p><p>e = y观测 − ŷ</p></template></figure><figure hidden><img src="slides/07.webp" alt="第 7 页：读图时保留坐标单位与有效范围" width="1440" height="810" loading=lazy><template><h2>读图时保留坐标单位与有效范围</h2><p>改变两轴的显示比例，同一条直线看起来可能更陡。应从坐标读数计算斜率，并标出自变量的取值范围。</p><p>若用于带单位的数据，斜率的单位为纵轴单位除以横轴单位，截距与纵轴同单位。区间外的预测还依赖模型假设。</p></template></figure><figure hidden><img src="slides/08.webp" alt="第 8 页：自测｜用第三次观测检查模型" width="1440" height="810" loading=lazy><template><h2>自测｜用第三次观测检查模型</h2><p>新的观测为 (0,4)、(2,1)、(4,−1.8)。先用前两点建模，再预测 x = 4 时的 y 值。</p><p>最后一个点的绝对容差为 0.1。判断是否通过，并给出一项后续测量安排。</p></template></figure><figure hidden><img src="slides/09.webp" alt="第 9 页：解答｜第三点偏高 0.2" width="1440" height="810" loading=lazy><template><h2>解答｜第三点偏高 0.2</h2><p>前两点给出 k = −1.5、b = 4，故 ŷ(4) = −2，残差 = −1.8 − (−2) = +0.2，超出 0.1。</p><p>固定设置重复测量 x = 4，检查是否稳定偏高，再在 x = 3 处增加记录。用重复测量区分偶然读数与随 x 变化的偏差。</p></template></figure><figure hidden><img src="slides/10.webp" alt="第 10 页：本讲教材与阅读范围" width="1440" height="810" loading=lazy><template><h2>本讲教材与阅读范围</h2><p>Jay Abramson，《College Algebra 2e》，OpenStax，2021。</p><p>第 4 章 Linear Functions，第 4.1 节 Linear Functions 和第 4.2 节 Modeling with Linear Functions。配套建模实例</p><p><a href="https://openstax.org/books/college-algebra-2e/pages/4-2-modeling-with-linear-functions">openstax.org 教材来源</a></p><p><a href="https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions">openstax.org 教材来源</a></p></template></figure></div>
-<footer><div class="paging"><button id="previous">上一页</button><output aria-live="polite">1 / 10</output><button id="next">下一页</button></div>
-<select aria-label="跳到幻灯片"><option value="1">1. 亲手改变一条直线</option><option value="2">2. 实验先写预测，再动滑块</option><option value="3">3. 固定截距能观察绕纵轴截点的转动</option><option value="4">4. 固定斜率能观察等距的平移</option><option value="5">5. 把参数恢复出来，再用第三点检验</option><option value="6">6. 残差给模型一次反驳的机会</option><option value="7">7. 读图时保留坐标单位与有效范围</option><option value="8">8. 自测｜用第三次观测检查模型</option><option value="9">9. 解答｜第三点偏高 0.2</option><option value="10">10. 本讲教材与阅读范围</option></select></footer><details class="transcript"><summary>本页讲义与图表数据</summary><div id="page-text"></div></details>
-<noscript>请启用 JavaScript 翻页，或下载 PowerPoint 离线放映。</noscript></main></body></html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>亲手改变一条直线 · 把变化画出来</title><link rel="icon" href="data:,">
+    <link rel="stylesheet" href="../../../../web/presentation/presentation.css"></head><body>
+    <main class="lesson-deck"><header class="mast"><a class="book" href="../../../../web/index.html">把变化画出来</a>
+    <span class="lecture">第 2 讲</span><nav aria-label="课件工具">
+    <a href="#3">课堂实验</a><a href="#9">随堂自测</a><a href="https://openstax.org/books/college-algebra-2e/pages/4-2-modeling-with-linear-functions">教材</a>
+    <a href="experiment.pptx" download>下载 PowerPoint</a><button type="button" id="fullscreen">全屏</button></nav></header>
+    <progress aria-label="课时进度" value="1" max="11"></progress>
+    <div class="stage"><section class="slide slide-cover" data-page="1" data-role=""
+            aria-labelledby="title-1" >
+            <h1 id="title-1">亲手改变一条直线</h1>
+            <div class="spread paired"><div class="prose"><p>拖动参数观察变化，并通过示例数据验证自己的判断。</p></div><img class="cover" src="../../../../assets/cover.png" alt="坐标平面上的多条直线展示斜率变化"></div>
+            </section><section class="slide" data-page="2" data-role=""
+            aria-labelledby="title-2" hidden>
+            <h2 id="title-2">实验先写预测，再动滑块</h2>
+            <div class="spread"><div class="prose"><p>打开随堂练习，把斜率设为 1、截距设为 0。记录 x = −1、0、1 时的 y 值，作为比较组。</p><p>分别研究斜率和截距。每次只改一个参数，在观察图像前先写下自己的预测。</p></div></div>
+            </section><section class="slide" data-page="3" data-role="activity"
+            aria-labelledby="title-3" hidden>
+            <h2 id="title-3">固定截距能观察绕纵轴截点的转动</h2>
+            <div class="spread paired"><div class="prose"><p>保持 b = 1，把 k 从 1 改成 2。x = 0 时，两条线都通过 (0,1)。在 x = 1 处，新直线高出 1。</p><p>在 x = −1 处，差异方向相反。两条线在同一横坐标 x 的高度差为 (k₂−k₁)x。</p><p class="math">y₂(x) − y₁(x) = (k₂ − k₁)x</p></div><div class="workbench"><div class="native-activity"><style>.native-activity .plot canvas{display:block;width:100%;height:15rem}</style>
+<section class="lab" aria-label="直线参数实验"><div class="plot"><canvas id="plot" aria-label="当前直线的坐标图，参数可通过右侧滑块调整" role="img"></canvas><p class="small" id="description" aria-live="polite"></p></div><div class="controls"><p class="eyebrow">YOUR EQUATION</p><output id="equation" aria-live="polite">y = 1x + 0</output><label for="slope">斜率 k</label><input id="slope" type="range" min="-3" max="3" value="1" step="0.1"><label for="intercept">截距 b</label><input id="intercept" type="range" min="-4" max="4" value="0" step="0.1"><p>提示：试着让直线水平，或者让它经过点 (0, 2)。</p><button class="button secondary" id="reset">重置参数</button></div></section>
+</div></div></div>
+            </section><section class="slide" data-page="4" data-role=""
+            aria-labelledby="title-4" hidden>
+            <h2 id="title-4">固定斜率能观察等距的平移</h2>
+            <div class="spread"><div class="prose"><p>取 k = 2，先设 b = −1，再设 b = 2。在 x = −1、0、1 三处各记录两次输出。</p><p>三个位置的 y 值依次从 −3、−1、1 变为 0、2、4；差恒为 3。相同的纵向位移保留了直线的斜率。</p><p class="math">Δy = b₂ − b₁</p></div></div>
+            </section><section class="slide" data-page="5" data-role=""
+            aria-labelledby="title-5" hidden>
+            <h2 id="title-5">把参数恢复出来，再用第三点检验</h2>
+            <div class="spread paired"><div class="prose"><p>打开练习页的 CSV，选取 (−1,−1)、(1,3) 求斜率 4/2 = 2。将 x = 1 代回得到 b = 1。</p><p>把 (0,1) 留作独立检验点，模型给出 1。图显示三组数，横轴和纵轴均为无量纲变量。</p><p class="math">ŷ = 2x + 1</p><div class="derivation"><ol><li><strong>用两点拟合</strong><p>先由两点确定斜率和截距，并保持两点位置可区分。</p></li><li hidden><strong>第三点检验</strong><p>把独立的第三个横坐标代入，得到预测输出。</p></li><li hidden><strong>比较残差</strong><p>观测与预测之差带有输出量的单位。</p><p class="math">e = y观测−(mx+b)</p></li></ol><button type="button" data-step>展开下一步推导</button><button type="button" data-rewind>从头推导</button></div></div><figure class="data-plot" data-points="[[-1, -1], [0, 1], [1, 3]]">
+    <figcaption>输出 y 与 输入 x</figcaption><canvas aria-label="输出 y 随 输入 x 的变化"></canvas>
+    <label>选取数据点 <input type="range" min="0" max="2" value="0" step="1"></label>
+    <output aria-live="polite"></output><details><summary>查看数据表</summary>
+    <table><thead><tr><th scope="col">输入 x</th><th scope="col">输出 y</th></tr></thead><tbody><tr><td>-1</td><td>-1</td></tr><tr><td>0</td><td>1</td></tr><tr><td>1</td><td>3</td></tr></tbody></table></details></figure></div>
+            </section><section class="slide" data-page="6" data-role=""
+            aria-labelledby="title-6" hidden>
+            <h2 id="title-6">残差给模型一次反驳的机会</h2>
+            <div class="spread"><div class="prose"><p>若另一次读数为 x = 2、y = 5.3，模型预测 5.0，残差为 +0.3。残差符号说明观测在直线的哪一侧。</p><p>还需知道读数精度。若容许绝对误差是 0.1，该点超出容差；若是 0.5，单个观测不足以判定模型失效。</p><p class="math">e = y观测 − ŷ</p></div></div>
+            </section><section class="slide" data-page="7" data-role=""
+            aria-labelledby="title-7" hidden>
+            <h2 id="title-7">检查一条直线需要独立于拟合的第三个点</h2>
+            <div class="spread"><div class="prose"><p>如果前两点恰好给出斜率 2 和截距 1，模型就预报第三点 x=3 时 y=7。此时再测得 y=7.2，残差为 +0.2。</p><p>应把 0.2 与测量分辨率或收费取整规则比较。前两点总能确定一条非竖直直线，只有额外观测才提供独立检验。</p></div></div>
+            </section><section class="slide" data-page="8" data-role=""
+            aria-labelledby="title-8" hidden>
+            <h2 id="title-8">读图时保留坐标单位与有效范围</h2>
+            <div class="spread"><div class="prose"><p>改变两轴的显示比例，同一条直线看起来可能更陡。应从坐标读数计算斜率，并标出自变量的取值范围。</p><p>若用于带单位的数据，斜率的单位为纵轴单位除以横轴单位，截距与纵轴同单位。区间外的预测还依赖模型假设。</p></div></div>
+            </section><section class="slide" data-page="9" data-role="question"
+            aria-labelledby="title-9" hidden>
+            <h2 id="title-9">自测｜用第三次观测检查模型</h2>
+            <div class="spread paired"><div class="prose"><p>新的观测为 (0,4)、(2,1)、(4,−1.8)。先用前两点建模，再预测 x = 4 时的 y 值。</p><p>最后一个点的绝对容差为 0.1。判断是否通过，并给出一项后续测量安排。</p></div><form class="knowledge-check" data-answer="0.3" data-tolerance="0.05"
+        data-hint="先按时间求预测温度，按题目约定的顺序相减。" data-explanation="模型在第 4 min 给出 14.0 ℃，残差为 14.3−14.0=+0.3 ℃。">
+    <label for="class-answer">一项温度实验用模型 T=20−1.5t 预测冷却过程，T 以 ℃ 计、t 以 min 计。第 4 min 的独立实测为 14.3 ℃。取实测减预测为残差，求残差，保留一位小数。</label><div class="answer-row">
+    <input id="class-answer" name="value" type="text" inputmode="decimal" autocomplete="off" aria-describedby="answer-rule" required>
+    <span>℃</span><button type="submit">核对答案</button></div>
+    <small id="answer-rule">允许绝对误差 ±0.05 ℃</small>
+    <p role="status" aria-live="polite"></p></form></div>
+            </section><section class="slide" data-page="10" data-role=""
+            aria-labelledby="title-10" hidden>
+            <h2 id="title-10">解答｜第三点偏高 0.2</h2>
+            <div class="spread"><div class="prose"><p>前两点给出 k = −1.5、b = 4，故 ŷ(4) = −2，残差 = −1.8 − (−2) = +0.2，超出 0.1。</p><p>固定设置重复测量 x = 4，检查是否稳定偏高，再在 x = 3 处增加记录。用重复测量区分偶然读数与随 x 变化的偏差。</p></div></div>
+            </section><section class="slide" data-page="11" data-role=""
+            aria-labelledby="title-11" hidden>
+            <h2 id="title-11">本讲教材与阅读范围</h2>
+            <div class="spread"><div class="prose"><p>Jay Abramson，《College Algebra 2e》，OpenStax，2021。</p><p>第 4 章 Linear Functions，第 4.1 节 Linear Functions 和第 4.2 节 Modeling with Linear Functions。配套建模实例</p><ul class="reading"><li><a href="https://openstax.org/books/college-algebra-2e/pages/4-2-modeling-with-linear-functions">https://openstax.org/books/college-algebra-2e/pages/4-2-modeling-with-linear-functions</a></li><li><a href="https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions">https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions</a></li></ul></div></div>
+            </section></div><footer><label class="chapter-menu"><span>本讲目录</span>
+    <select aria-label="跳到幻灯片"><option value="1">1　亲手改变一条直线</option><option value="2">2　实验先写预测，再动滑块</option><option value="3">3　固定截距能观察绕纵轴截点的转动</option><option value="4">4　固定斜率能观察等距的平移</option><option value="5">5　把参数恢复出来，再用第三点检验</option><option value="6">6　残差给模型一次反驳的机会</option><option value="7">7　检查一条直线需要独立于拟合的第三个点</option><option value="8">8　读图时保留坐标单位与有效范围</option><option value="9">9　自测｜用第三次观测检查模型</option><option value="10">10　解答｜第三点偏高 0.2</option><option value="11">11　本讲教材与阅读范围</option></select></label>
+    <div class="paging"><button type="button" id="previous">上一页</button><output id="counter" aria-live="polite">1 / 11</output>
+    <button type="button" id="next">下一页</button></div></footer>
+    <noscript>启用 JavaScript 可操作模型和作答，也可下载 PowerPoint 阅读。</noscript></main>
+    <script src="experiment.js"></script>
+<script>
+(() => {
+  const lab = document.querySelector('.native-activity');
+  const slider = lab.querySelector('input[type="range"]');
+  let lastWidth = 0;
+  new ResizeObserver(([entry]) => {
+    const width = entry.contentRect.width;
+    if (width > 0 && lastWidth !== width && slider) {
+      slider.dispatchEvent(new Event('input', { bubbles: true }));
+    }
+    lastWidth = width;
+  }).observe(lab);
+})();
+</script><script defer src="../../../../web/presentation/presentation.js"></script></body></html>
