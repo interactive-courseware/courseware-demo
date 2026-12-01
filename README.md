@@ -1,6 +1,6 @@
 # courseware-demo · 把变化画出来
 
-符合 `courseware-skill` v1.0 的静态示范课程。以斜率和截距为主题，包含讲解、判断题、可拖动参数的 Canvas 实验和可下载的 CSV 数据。
+符合 `courseware-skill` v1.0 的静态示范课程。学生从课时入口翻阅课堂讲授页，可下载同版可编辑 PowerPoint，并从“随堂练习”进入判断题或可拖动参数的 Canvas 实验。
 
 ## 内容
 
@@ -12,6 +12,17 @@
 
 “Courseware 示例项目”是此规范演示的项目署名，不代表虚构的个人教师，也不对应平台账号。
 
+## 教材与两讲安排
+
+主教材为 Jay Abramson 的《College Algebra 2e》（OpenStax，2021）。课程首页和每讲末页列出对应的教材范围。
+
+| 课时 | 教材 | 课堂任务 |
+| --- | --- | --- |
+| 一条直线里的两个参数 | §4.1 *Linear Functions* | 根据里程与车费算出斜率和截距，用另一组观测核对同一条直线。[讲授预览](lessons/theory/introduction/web/index.html) · [教材](https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions) |
+| 亲手改变一条直线 | §4.1、§4.2 *Modeling with Linear Functions* | 分别固定斜率或截距，对照图像和 CSV 读数，再检查建模结果在哪个区间内有意义。[讲授预览](lessons/lab/experiment/web/index.html) · [教材](https://openstax.org/books/college-algebra-2e/pages/4-2-modeling-with-linear-functions) |
+
+计划课时“从直线到曲线”在目录标为计划中。两份 PPTX 和实验 CSV 均可从门户下载。
+
 ## 本地预览
 
 ```bash
@@ -21,6 +32,16 @@ python3 -m http.server 8817 --bind 127.0.0.1
 打开 `http://127.0.0.1:8817/web/index.html`。这是本地静态开发预览，不提供登录；对外发布应由课程平台统一鉴权。
 
 课程运行不调用服务器 API，也不依赖在线字体或脚本。所有资源采用相对路径，可整体挂载到任意多层发布前缀。计划课时不提供空入口，不把练习状态冒充平台个人学习进度。
+
+## 更新讲稿和预览
+
+修改本仓库根目录的 [slides.json](slides.json) 来调整逐页讲稿、算例、图表数据和阅读章目。两讲使用技能仓库的 `assets/lecture-template.pptx`。在作者机准备 `python-pptx`、`PyMuPDF`、`Pillow` 及可执行的 LibreOffice `soffice`，从本仓库运行以下命令。
+
+```sh
+python3 ../courseware-skill/scripts/build_decks.py .
+```
+
+核对两讲的翻页、PPTX 下载和活动入口后，将生成的 PPTX、预览图片、页面及更新的 `course.json` 一起提交。课堂讲解改在讲稿中，操作环节改在对应的 `activity.html` 及实验脚本中。浏览时只需要课程包内的静态文件。
 
 ## 校验与接入
 

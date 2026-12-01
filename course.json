@@ -125,6 +125,24 @@
       "lesson_ids": [
         "experiment"
       ]
+    },
+    {
+      "id": "introduction-pptx",
+      "title": "一条直线里的两个参数 · PowerPoint",
+      "kind": "document",
+      "path": "lessons/theory/introduction/web/introduction.pptx",
+      "lesson_ids": [
+        "introduction"
+      ]
+    },
+    {
+      "id": "experiment-pptx",
+      "title": "亲手改变一条直线 · PowerPoint",
+      "kind": "document",
+      "path": "lessons/lab/experiment/web/experiment.pptx",
+      "lesson_ids": [
+        "experiment"
+      ]
     }
   ],
   "publish": {
