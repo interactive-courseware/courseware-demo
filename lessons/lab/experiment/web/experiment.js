@@ -28,7 +28,7 @@ function draw() {
   }
   ctx.stroke(); ctx.fillStyle = '#bc8b4b';
   ctx.beginPath(); ctx.arc(cx, cy - b * scale, 6, 0, Math.PI * 2); ctx.fill();
-  document.querySelector('#equation').textContent = `y = ${k}x ${b < 0 ? '−' : '+'} ${Math.abs(b)}`;
+  document.querySelector('#equation').textContent = `\\(y = ${k}x ${b < 0 ? '-' : '+'} ${Math.abs(b)}\\)`;
   document.querySelector('#description').textContent = `斜率 ${k}，截距 ${b}。直线经过 (0, ${b})，${k > 0 ? '从左向右上升' : k < 0 ? '从左向右下降' : '保持水平'}。`;
 }
 slope.addEventListener('input', draw);

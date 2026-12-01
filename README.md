@@ -14,7 +14,7 @@
 
 ## 教材与两讲安排
 
-主教材为 Jay Abramson 的《College Algebra 2e》（OpenStax，2021）。课程首页和每讲末页列出对应的教材范围。
+主教材为 Jay Abramson 的《College Algebra 2e》（OpenStax，2021）。本示例选讲直线参数和数据建模。课程首页展开“本讲教学内容与教材对照”，可从知识点跳到对应讲义页。每讲末页可查原书出处。
 
 | 课时 | 教材 | 课堂任务 |
 | --- | --- | --- |
@@ -35,13 +35,17 @@ python3 -m http.server 8817 --bind 127.0.0.1
 
 ## 更新讲稿和课堂页
 
-修改本仓库根目录的 [slides.json](slides.json) 来调整逐页讲稿、算例、图表数据和阅读章目。两讲使用技能仓库的 `assets/lecture-template.pptx`。在作者机准备 `python-pptx`、`Pillow` 和用于提取活动的 `lxml`，从本仓库运行以下命令。
+在讲稿中调整正文、图表、算例与教材映射。每讲的 `coverage` 以确切页标题关联教材。正文公式用 `\( ... \)`，`equation` 和 `steps[].equation` 填裸 TeX。JSON 中的反斜杠须转义。作者机使用 Node.js、Python 的 `python-pptx`、`Pillow`、`lxml` 和 `playwright`、可启动的 Chrome，以及 Microsoft Office 提供的 MathML 转 OMML 样式表 `MML2OMML.XSL`。若样式表位置与 macOS Word 默认安装不同，设置 `COURSEWARE_MML2OMML` 指向实际文件。[本课讲稿](slides.json) · [作者环境与示例](https://github.com/interactive-courseware/courseware-skill/blob/main/references/lesson-presentations.md)
+
+在相邻检出的技能仓库可用时，从本仓库运行生成器。
 
 ```sh
 python3 ../courseware-skill/scripts/build_decks.py .
 ```
 
-核对两讲的目录跳页、推导、PPTX 下载、课堂实验和自测后，将生成的 PPTX、原生课堂页面、脚本及更新的 `course.json` 一起提交。课堂讲解改在讲稿中，操作环节改在对应的 `activity.html` 及实验脚本中。浏览时只需要课程包内的静态文件。
+课堂实验的控件与计算逻辑保存在对应的 `activity.html` 和实验脚本中。生成器输出离线 KaTeX、MathML 和公式字体，下载的 13.6 × 8.5 英寸 PowerPoint 保留可编辑的 Office Math。将改好的讲稿、PPTX、原生页面、静态依赖和 `course.json` 一起提交。
+
+验收时在 1512 × 982 与 1440 × 900 的桌面 CSS 视口检查 16:10 画布及翻页栏，在 390 × 844 检查手机单栏。点击课程首页的教材页名，展开推导，改变滑块并复算图上读数。分别提交错误和正确答案，下载 PPTX，核对公式、正文与图表的位置。
 
 ## 校验与接入
 

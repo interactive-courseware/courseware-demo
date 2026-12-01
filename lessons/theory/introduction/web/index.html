@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
     <title>一条直线里的两个参数 · 把变化画出来</title><link rel="icon" href="data:,">
-    <link rel="stylesheet" href="../../../../web/presentation/presentation.css"></head><body>
+    <link rel="stylesheet" href="../../../../web/presentation/katex/katex.min.css"><link rel="stylesheet" href="../../../../web/presentation/presentation.css"><script defer src="../../../../web/presentation/katex/katex.min.js"></script><script defer src="../../../../web/presentation/lesson-math.js"></script></head><body>
     <main class="lesson-deck"><header class="mast"><a class="book" href="../../../../web/index.html">把变化画出来</a>
     <span class="lecture">第 1 讲</span><nav aria-label="课件工具">
     <a href="#8">课堂实验</a><a href="#9">随堂自测</a><a href="https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions">教材</a>
@@ -13,43 +13,43 @@
             </section><section class="slide" data-page="2" data-role=""
             aria-labelledby="title-2" hidden>
             <h2 id="title-2">两张车票能告诉我们怎样计费</h2>
-            <div class="spread"><div class="prose"><p>假设同一辆出租车按里程线性收费。2 km 的账单为 11 元，5 km 为 20 元。先在纸上画出这两个点。</p><p>多行驶 3 km 多付 9 元。这个变化量包含的是追加里程的费用，起步时的固定费用还要另算。</p></div></div>
+            <div class="spread"><div class="prose"><p>假设同一辆出租车按里程线性收费。\(2 \mathrm{km}\) 的账单为 11 元，\(5 \mathrm{km}\) 为 20 元。先在纸上画出这两个点。</p><p>多行驶 \(3 \mathrm{km}\) 多付 9 元。这个变化量包含的是追加里程的费用，起步时的固定费用还要另算。</p></div></div>
             </section><section class="slide" data-page="3" data-role=""
             aria-labelledby="title-3" hidden>
             <h2 id="title-3">斜率表示每增加一单位输入的变化</h2>
-            <div class="spread"><div class="prose"><p>把里程差放在分母、费用差放在分子。两个点交换顺序时，分子与分母的符号同时改变。</p><p>本例斜率为 3 元/km。单位决定它回答哪一个问题；若用公里差除以费用差，求到的是每元能行驶的公里数。</p><p class="math">k = (y₂ − y₁)/(x₂ − x₁)</p></div></div>
+            <div class="spread"><div class="prose"><p>把里程差放在分母、费用差放在分子。两个点交换顺序时，分子与分母的符号同时改变。</p><p>本例斜率为 3 元\(/\mathrm{km}\)。单位决定它回答哪一个问题；若用公里差除以费用差，求到的是每元能行驶的公里数。</p><p class="math">\(k=\frac{y_2-y_1}{x_2-x_1}\)</p></div></div>
             </section><section class="slide" data-page="4" data-role=""
             aria-labelledby="title-4" hidden>
             <h2 id="title-4">截距由任意一个实测点恢复</h2>
-            <div class="spread"><div class="prose"><p>将点 (2,11) 代入 y = 3x + b。分别减去随里程产生的 6 元，得到固定部分 b = 5 元。</p><p>换用 (5,20) 可交叉核验：20 − 3×5 = 5。模型给出 0 km 时的截距；是否实际收取需结合计费规则。</p><p class="math">y = 3x + 5</p><div class="derivation"><ol><li><strong>选一张车票</strong><p>输入为行驶里程 x，输出为票价 y。两张票应采用同一计价规则。</p></li><li hidden><strong>先求斜率</strong><p>票价差除以里程差得到每单位里程的价格。</p><p class="math">m = Δy/Δx</p></li><li hidden><strong>把斜率代回</strong><p>用一组实测坐标求固定起步费。</p><p class="math">b = y₁−mx₁</p></li></ol><button type="button" data-step>展开下一步推导</button><button type="button" data-rewind>从头推导</button></div></div></div>
+            <div class="spread"><div class="prose"><p>将点 \((2,11)\) 代入 \(y = 3x + b\)。分别减去随里程产生的 6 元，得到固定部分 \(b = 5\) 元。</p><p>换用 \((5,20)\) 可交叉核验：\(20 - 3\times 5 = 5\)。模型给出 \(0 \mathrm{km}\) 时的截距；是否实际收取需结合计费规则。</p><p class="math">\(y=3x+5\)</p><div class="derivation"><ol><li><strong>选一张车票</strong><p>输入为行驶里程 \(x\)，输出为票价 \(y\)。两张票应采用同一计价规则。</p></li><li hidden><strong>先求斜率</strong><p>票价差除以里程差得到每单位里程的价格。</p><p class="math">\(m=\frac{\Delta y}{\Delta x}\)</p></li><li hidden><strong>把斜率代回</strong><p>用一组实测坐标求固定起步费。</p><p class="math">\(b=y_1-mx_1\)</p></li></ol><button type="button" data-step>展开下一步推导</button><button type="button" data-rewind>从头推导</button></div></div></div>
             </section><section class="slide" data-page="5" data-role=""
             aria-labelledby="title-5" hidden>
             <h2 id="title-5">直线上相同的横向步长带来相同增量</h2>
-            <div class="spread paired"><div class="prose"><p>沿横轴从 0 到 5 km，费用从 5 到 20 元。任选相距 1 km 的两点，纵向差均为 3 元。</p><p>试比较 (1,8) 与 (4,17)。这对点的费用差 9 元，除以里程差 3 km 得到同一个斜率。</p></div><figure class="data-plot" data-points="[[0, 5], [1, 8], [2, 11], [3, 14], [4, 17], [5, 20]]">
-    <figcaption>车费 (元) 与 里程 (km)</figcaption><canvas aria-label="车费 (元) 随 里程 (km) 的变化"></canvas>
+            <div class="spread paired"><div class="prose"><p>沿横轴从 0 到 \(5 \mathrm{km}\)，费用从 5 到 20 元。任选相距 \(1 \mathrm{km}\) 的两点，纵向差均为 3 元。</p><p>试比较 \((1,8)\) 与 \((4,17)\)。这对点的费用差 9 元，除以里程差 \(3 \mathrm{km}\) 得到同一个斜率。</p></div><figure class="data-plot" data-points="[[0, 5], [1, 8], [2, 11], [3, 14], [4, 17], [5, 20]]">
+    <figcaption>车费 (元) 与 里程 (km)</figcaption><div class="plot-area"><canvas role="img" aria-label="数据曲线，数值见下方数据表"></canvas><span class="axis-y" aria-hidden="true">车费 (元)</span><span class="axis-x" aria-hidden="true">里程 (km)</span></div>
     <label>选取数据点 <input type="range" min="0" max="5" value="0" step="1"></label>
     <output aria-live="polite"></output><details><summary>查看数据表</summary>
-    <table><thead><tr><th scope="col">里程 (km)</th><th scope="col">车费 (元)</th></tr></thead><tbody><tr><td>0</td><td>5</td></tr><tr><td>1</td><td>8</td></tr><tr><td>2</td><td>11</td></tr><tr><td>3</td><td>14</td></tr><tr><td>4</td><td>17</td></tr><tr><td>5</td><td>20</td></tr></tbody></table></details></figure></div>
+    <table><thead><tr><th scope="col" data-label="里程 (km)">里程 (km)</th><th scope="col" data-label="车费 (元)">车费 (元)</th></tr></thead><tbody><tr><td>0</td><td>5</td></tr><tr><td>1</td><td>8</td></tr><tr><td>2</td><td>11</td></tr><tr><td>3</td><td>14</td></tr><tr><td>4</td><td>17</td></tr><tr><td>5</td><td>20</td></tr></tbody></table></details></figure></div>
             </section><section class="slide" data-page="6" data-role=""
             aria-labelledby="title-6" hidden>
             <h2 id="title-6">水平线与竖直线要分开处理</h2>
-            <div class="spread"><div class="prose"><p>若所有里程使用同一票价，输出恒定，斜率为零。在函数模型中，每个允许的输入只有一个输出。</p><p>若两条记录的 x 相同、y 却不同，分母为零。单凭这两点不能写成 y = kx + b，应该回查记录或额外条件。</p></div></div>
+            <div class="spread"><div class="prose"><p>若所有里程使用同一票价，输出恒定，斜率为零。在函数模型中，每个允许的输入只有一个输出。</p><p>若两条记录的 \(x\) 相同、\(y\) 却不同，分母为零。单凭这两点不能写成 \(y = kx + b\)，应该回查记录或额外条件。</p></div></div>
             </section><section class="slide" data-page="7" data-role=""
             aria-labelledby="title-7" hidden>
             <h2 id="title-7">算例｜预算能负担多少里程？</h2>
-            <div class="spread"><div class="prose"><p>已知预算为 32 元，固定费用 5 元，每公里 3 元。先扣除固定部分，剩下 27 元支付里程费用。</p><p>27 元 ÷ 3 元/km = 9 km。将 9 km 代回原式得到 32 元；只有在线性费率适用的区间内，这个反算才有意义。</p><p class="math">x = (y − 5)/3</p></div></div>
+            <div class="spread"><div class="prose"><p>已知预算为 32 元，固定费用 5 元，每公里 3 元。先扣除固定部分，剩下 27 元支付里程费用。</p><p>27 元 \(\div 3\) 元\(/\mathrm{km} = 9 \mathrm{km}\)。将 \(9 \mathrm{km}\) 代回原式得到 32 元；只有在线性费率适用的区间内，这个反算才有意义。</p><p class="math">\(x=\frac{y-5}{3}\)</p></div></div>
             </section><section class="slide" data-page="8" data-role="activity"
             aria-labelledby="title-8" hidden>
             <h2 id="title-8">改变截距，再用原斜率核对两点</h2>
-            <div class="spread paired"><div class="prose"><p>打开随堂练习，先在截距 b = 1 的直线上读取 x = 0 和 x = 2 两处的高度，再回答页面中把截距改为 3 的判断题。</p><p>在纸上画出新的两点。它们的高度都应增加 2，而两点高度之差仍等于 2m，斜率保持原值。</p></div><div class="workbench"><div class="native-activity">
-<section class="quiz"><h3>试着判断一下</h3><p>如果只把 b 从 1 改为 3，这条直线会怎样？</p><button class="button secondary" data-answer="wrong">变得更陡</button><button class="button secondary" data-answer="right">向上平移 2 个单位</button><p class="feedback" role="status" aria-live="polite"></p></section>
+            <div class="spread paired"><div class="prose"><p>打开随堂练习，先在截距 \(b = 1\) 的直线上读取 \(x = 0\) 和 \(x = 2\) 两处的高度，再回答页面中把截距改为 3 的判断题。</p><p>在纸上画出新的两点。它们的高度都应增加 2，而两点高度之差仍等于 \(2\mathrm{m}\)，斜率保持原值。</p></div><div class="workbench"><div class="native-activity">
+<section class="quiz"><h3>试着判断一下</h3><p>如果只把 \(b\) 从 1 改为 3，这条直线会怎样？</p><button class="button secondary" data-answer="wrong">变得更陡</button><button class="button secondary" data-answer="right">向上平移 2 个单位</button><p class="feedback" role="status" aria-live="polite"></p></section>
 </div></div></div>
             </section><section class="slide" data-page="9" data-role="question"
             aria-labelledby="title-9" hidden>
             <h2 id="title-9">自测｜两个水位读数足以确定什么？</h2>
-            <div class="spread paired"><div class="prose"><p>水箱匀速排水。t = 2 min 时水深 18 cm，t = 5 min 时水深 12 cm。求斜率、初始水深和排空时间。</p><p>用量纲解释斜率的符号；说明把公式一直用到 20 min 会出现什么问题。</p></div><form class="knowledge-check" data-answer="17" data-tolerance="0.05"
-        data-hint="由两组里程和车费的差求每公里费用，再用其中一个点定截距。" data-explanation="斜率为 (20−11)/(5−2)=3 元/km，截距为 5 元，所以 4 km 收费 3×4+5=17.0 元。">
-    <label for="class-answer">出租车在比较区间按线性模型 y=kx+b 计费。2 km 时收费 11 元，5 km 时收费 20 元。按这个模型，4 km 应收费多少元？保留一位小数。</label><div class="answer-row">
+            <div class="spread paired"><div class="prose"><p>水箱匀速排水。\(t = 2 \min\) 时水深 \(18 \mathrm{cm}\)，\(t = 5 \min\) 时水深 \(12 \mathrm{cm}\)。求斜率、初始水深和排空时间。</p><p>用量纲解释斜率的符号；说明把公式一直用到 \(20 \min\) 会出现什么问题。</p></div><form class="knowledge-check" data-answer="17" data-tolerance="0.05"
+        data-hint="由两组里程和车费的差求每公里费用，再用其中一个点定截距。" data-explanation="斜率为 \((20-11)/(5-2)=3\) 元\(/\mathrm{km}\)，截距为 5 元，所以 \(4 \mathrm{km}\) 收费 \(3\times 4+5=17.0\) 元。">
+    <label for="class-answer">出租车在比较区间按线性模型 \(y=kx+b\) 计费。\(2 \mathrm{km}\) 时收费 11 元，\(5 \mathrm{km}\) 时收费 20 元。按这个模型，\(4 \mathrm{km}\) 应收费多少元？保留一位小数。</label><div class="answer-row">
     <input id="class-answer" name="value" type="text" inputmode="decimal" autocomplete="off" aria-describedby="answer-rule" required>
     <span>元</span><button type="submit">核对答案</button></div>
     <small id="answer-rule">允许绝对误差 ±0.05 元</small>
@@ -57,7 +57,7 @@
             </section><section class="slide" data-page="10" data-role=""
             aria-labelledby="title-10" hidden>
             <h2 id="title-10">解答｜排空时模型停止适用</h2>
-            <div class="spread"><div class="prose"><p>k = (12−18)/(5−2) = −2 cm/min。由 18 = −2×2+b 得 b = 22 cm，水深模型为 h = 22−2t。</p><p>令 h = 0 得排空时间 11 min。负水深没有物理意义，因此取 0 ≤ t ≤ 11 min，并要求排水速度可近似视为常数。</p></div></div>
+            <div class="spread"><div class="prose"><p>\(k = (12-18)/(5-2) = -2 \mathrm{cm}/\min\)。由 \(18 = -2\times 2+b\) 得 \(b = 22 \mathrm{cm}\)，水深模型为 \(h = 22-2t\)。</p><p>令 \(h = 0\) 得排空时间 \(11 \min\)。负水深没有物理意义，因此取 \(0 \le t \le 11 \min\)，并要求排水速度可近似视为常数。</p></div></div>
             </section><section class="slide" data-page="11" data-role=""
             aria-labelledby="title-11" hidden>
             <h2 id="title-11">本讲教材与阅读范围</h2>
@@ -67,4 +67,6 @@
     <div class="paging"><button type="button" id="previous">上一页</button><output id="counter" aria-live="polite">1 / 11</output>
     <button type="button" id="next">下一页</button></div></footer>
     <noscript>启用 JavaScript 可操作模型和作答，也可下载 PowerPoint 阅读。</noscript></main>
-    <script src="lesson.js"></script><script defer src="../../../../web/presentation/presentation.js"></script></body></html>
+    <script defer src="../../../../web/presentation/katex/katex.min.js"></script>
+<script defer src="../../../../web/presentation/lesson-math.js"></script>
+<script src="lesson.js"></script><script defer src="../../../../web/presentation/presentation.js"></script></body></html>
