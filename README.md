@@ -49,15 +49,34 @@ python3 ../courseware-skill/scripts/build_decks.py .
 
 验收时在 1512 × 982 与 1440 × 900 的桌面 CSS 视口检查 16:10 画布及翻页栏，在 390 × 844 检查手机单栏。点击课程首页的教材页名，展开推导，改变滑块并复算图上读数。分别提交错误和正确答案，下载 PPTX，核对公式、正文与图表的位置。
 
-## 校验与接入
+## 复制为新课程
 
-在 `courseware-dev` 工作区执行：
+将本仓库的已跟踪文件复制到新的空目录。在 Demo 仓库根目录执行，例如：
 
-```bash
-python3 scripts/env-run.py apps/courseware-api uv run courseware validate ../courseware-demo
-python3 scripts/env-run.py apps/courseware-api uv run courseware import-local ../courseware-demo --username admin --list
+```sh
+COURSE_ROOT="$(mktemp -d)/linear-models"
+mkdir "$COURSE_ROOT"
+git archive HEAD | tar -xf - -C "$COURSE_ROOT"
 ```
 
-正式 Git 接入时提交课程成品，并在门户管理页登记本仓库的 HTTPS 地址、分支和 slug `courseware-demo`。保持 `course.json` 与页面目录一致。
+- 在 `course.json` 中填写新课程的 `slug`、标题、简介、描述、标签、封面及替代文本、真实署名和角色。改动作者、分组、章节或课时 ID 时同步更新引用。保留计划课时的 `planned` 状态，待内容齐备再提供入口。
+- 编辑 `web/index.html` 中手写的标题、简介、课程目录及相对链接。更新 `slides.json` 的书目信息、课时键、正文、自测和教材映射。讲稿课时键须与清单中的已发布课时 ID 一致。
+- 编辑各课时的 `activity.html` 和同目录脚本。实验的 `code/line-example.csv` 是源码和下载资源。移动课时或数据时同步修改清单入口、资源、白名单、首页与实验内相对链接，并删除旧路径的成品。
+- 课时 `web/index.html`、课时 PPTX 和 `web/presentation/` 由生成器写入。课程首页只有 `textbook-readings` 区块是生成的。清单的课程信息由作者维护，生成器补入课时入口、PPTX、活动页及共享组件发布项，并更新 PPTX 资源记录。活动脚本、CSV、封面和首页依赖须被白名单覆盖。`slides.json`、README 和 Git 元数据留在发布范围外。
 
-规则以 `courseware-skill` 的 Schema 与标准为准，不在此仓库复制规范。完整平台浏览器测试已覆盖本课程的版本路径、Canvas 交互、下载和鉴权；本地封面是代码绘制的坐标示意图。
+用同一套作者环境运行生成器。将 `SKILL_ROOT` 设置为已检出的课程制作 Skill 绝对路径。
+
+```sh
+python3 "$SKILL_ROOT/scripts/build_decks.py" "$COURSE_ROOT"
+```
+
+## 校验与接入
+
+先按 `courseware-dev` 的说明初始化本地门户，再在该工作区根目录执行。使用待检查课程的绝对路径及本地已启用的管理员用户名。
+
+```sh
+python3 scripts/env-run.py apps/courseware-api uv run courseware validate "$COURSE_ROOT"
+python3 scripts/env-run.py apps/courseware-api uv run courseware import-local "$COURSE_ROOT" --username admin --list
+```
+
+登录本地门户，打开导入课程的入口。使用门户返回的版本路径检查课程首页、课时、活动脚本和附件，确认链接在版本前缀下能访问。正式 Git 接入时提交课程成品，并在门户登记课程仓库的 HTTPS 地址、分支和与 `course.json` 一致的 slug。[课程仓库标准与 Schema](https://github.com/interactive-courseware/courseware-skill)
