@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>采样与混叠 · 示范课</title>
+<link rel="stylesheet" href="deck.css">
+<script src="deck.js" defer></script>
+<header class="toolbar">
+  <a href="../../../../web/index.html">课程目录</a>
+  <label>跳至 <select id="pages">
+    <option value="cover">封面</option>
+    <option value="chapter">章节</option>
+    <option value="concept">概念</option>
+    <option value="chart">图表</option>
+    <option value="practice">实验</option>
+    <option value="summary">总结</option>
+  </select></label>
+</header>
+<main>
+  <section class="slide dark split" id="cover">
+    <div><p class="eyebrow">信号处理入门</p><h1 tabindex="-1">采样与混叠</h1>
+    <p>两条不同频率的波，为什么会留下相同的采样点？</p></div>
+    <div class="hero-equation" aria-hidden="true">9 Hz<br><span>↔</span><br>3 Hz</div>
+  </section>
+  <section class="slide dark" id="chapter">
+    <p class="eyebrow">连续信号与离散测量</p>
+    <h2 tabindex="-1">从波形到读数</h2>
+    <p>先看每秒记录多少次，再判断读数能区分哪些频率。</p>
+  </section>
+  <section class="slide" id="concept">
+    <h2 tabindex="-1">采样率决定观测间隔</h2>
+    <div class="split">
+      <p>每隔固定时间记录一次信号值。每秒记录 12 次，采样率就是 12 Hz，间隔为 1/12 秒。</p>
+      <div class="card"><strong>奈奎斯特频率</strong><p>采样率的一半。对于最高频率为 9 Hz 的带限信号，理论上应选大于 18 Hz 的采样率。</p></div>
+    </div>
+  </section>
+  <section class="slide" id="chart">
+    <h2 tabindex="-1">9 Hz 和 3 Hz 共享采样点</h2>
+    <figure><canvas id="comparison" width="880" height="225" aria-hidden="true"></canvas>
+    <figcaption><span class="teal">实线 9 Hz</span> · <span class="orange">虚线 3 Hz</span> · 圆点为 12 Hz 采样值。两条零相位余弦在前三个采样时刻的读数均为 1、0、−1。</figcaption></figure>
+  </section>
+  <section class="slide" id="practice">
+    <h2 tabindex="-1">提高采样率，观察频率判断</h2>
+    <label for="rate">采样率（Hz）</label>
+    <input id="rate" type="range" min="10" max="30" value="12">
+    <output id="reading" for="rate" aria-live="polite">12 Hz。9 Hz 的折叠频率为 3 Hz。</output>
+    <figure><canvas id="experiment" width="880" height="225" aria-hidden="true"></canvas>
+    <figcaption><span class="teal">实线为 9 Hz</span>，<span class="orange">虚线为折叠频率</span>。试着找出首次高于 18 Hz 的设置。</figcaption></figure>
+  </section>
+  <section class="slide" id="summary">
+    <h2 tabindex="-1">采样前先检查最高频率</h2>
+    <ol><li>采样率越高，观测间隔越短。</li><li>采样率为 12 Hz 时，9 Hz 可以被误判为 3 Hz。</li><li>采样率取大于信号最高频率的两倍，并在采样前滤除超出范围的成分。</li></ol>
+    <a href="#practice">返回实验</a>
+  </section>
+</main>
+<nav class="toolbar" aria-label="课件翻页" hidden>
+  <button type="button" id="previous">上一页</button>
+  <span id="position"></span>
+  <button type="button" id="next">下一页</button>
+</nav>
+</html>

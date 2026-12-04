@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "slug": "sampling-and-aliasing",
+  "title": "采样与混叠",
+  "summary": "用同一组采样点观察两个频率。",
+  "description": "从连续信号与离散读数出发，比较采样率如何改变频率判断。",
+  "language": "zh-CN",
+  "tags": [
+    "数学直觉",
+    "交互实验",
+    "入门"
+  ],
+  "level": "introductory",
+  "entry": "web/index.html",
+  "images": [
+    {
+      "id": "course-cover",
+      "role": "cover",
+      "path": "assets/cover.png",
+      "alt": "9 Hz 与 3 Hz 余弦共享 12 Hz 采样点",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "creators": [
+    {
+      "id": "courseware-demo-team",
+      "name": "Courseware 示例项目",
+      "roles": [
+        "author",
+        "instructor"
+      ],
+      "organization": "规范示范课程",
+      "bio": "用于展示课程仓库标准和交互式内容的示例署名，不对应平台登录账号。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "lab",
+      "title": "动手实验"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "sampling",
+      "title": "采样与频率判断"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sampling",
+      "title": "采样与混叠",
+      "summary": "用同一组采样点观察两个频率。",
+      "group_id": "lab",
+      "kind": "lab",
+      "chapter_ids": [
+        "sampling"
+      ],
+      "creator_ids": [
+        "courseware-demo-team"
+      ],
+      "status": "published",
+      "entry": "lessons/lab/sampling/web/index.html",
+      "keywords": [
+        "采样",
+        "混叠"
+      ],
+      "duration_minutes": 10
+    }
+  ],
+  "resources": [],
+  "publish": {
+    "include": [
+      "web/index.html",
+      "assets/cover.png",
+      "lessons/lab/sampling/web/index.html",
+      "lessons/lab/sampling/web/deck.css",
+      "lessons/lab/sampling/web/deck.js"
+    ]
+  }
+}
