@@ -1,0 +1,59 @@
+:root {
+  --navy: #10243a;
+  --paper: #f7f9fb;
+  --teal: #006f66;
+  --orange: #a33e0b;
+  font: 18px/1.6 Inter, system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--navy);
+  background: #e6edf3;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; padding: 1rem; }
+[hidden] { display: none !important; }
+.slide, .toolbar { width: min(100%, 1080px); margin-inline: auto; }
+.slide {
+  background: var(--paper);
+  padding: clamp(1.2rem, 5vw, 4rem);
+  display: grid;
+  align-content: center;
+  margin-block: 0.8rem;
+  border-radius: 1rem;
+  overflow-wrap: anywhere;
+}
+.dark { background: var(--navy); color: white; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: center; }
+.eyebrow { font-weight: 700; color: #79e4d3; }
+.hero-equation { font-size: clamp(2rem, 6vw, 5rem); line-height: 1; color: #79e4d3; text-align: center; font-weight: 800; }
+.hero-equation span { color: #ffb387; }
+h1, h2 { line-height: 1.15; margin: 0 0 1rem; }
+h1 { font-size: clamp(2.3rem, 6vw, 5rem); }
+h2 { font-size: clamp(1.65rem, 4vw, 3.1rem); }
+p, ol { margin: 0 0 1rem; max-width: 55ch; }
+li + li { margin-top: 0.65rem; }
+.card { background: #e0f3ef; padding: 1.25rem; border-left: 4px solid var(--teal); border-radius: 0.5rem; }
+.card p { margin: 0.4rem 0 0; }
+.toolbar { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+a { color: var(--teal); }
+.button, button, select {
+  font: inherit;
+  min-height: 44px;
+  border: 1px solid #8295a8;
+  border-radius: 0.45rem;
+  background: white;
+  color: var(--navy);
+  padding: 0.35rem 0.8rem;
+}
+.button { justify-self: start; }
+button:disabled { opacity: 0.5; }
+:focus-visible { outline: 3px solid #b54c16; outline-offset: 4px; }
+.dark :focus-visible { outline-color: #ffb387; }
+figure { margin: 0.75rem 0 0; }
+canvas { width: 100%; display: block; height: auto; background: white; border-radius: 0.5rem; }
+figcaption { margin-top: 0.45rem; }
+.teal { color: var(--teal); font-weight: 700; }
+.orange { color: var(--orange); font-weight: 700; }
+input[type="range"] { width: 100%; min-height: 44px; accent-color: var(--teal); }
+output { font-weight: 700; }
+@media (min-width: 760px) { .slide { min-height: auto; aspect-ratio: 16 / 10; } }
+@media (max-width: 759px) { .split { grid-template-columns: 1fr; } }
